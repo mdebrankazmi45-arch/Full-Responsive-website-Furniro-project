@@ -1,0 +1,545 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,li{
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.mobile_menu {
+    display: none;
+}
+
+/*============== THE NAVBAR STYLING START FORM HERE===================== */
+
+:root {
+	--primary: #b88e2f;
+}
+
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "Montserrat", sans-serif;
+}
+
+nav {
+    box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
+    height: 100px;
+}
+
+.container{
+         width:1440px;
+         
+         padding: 30px 55px;
+         margin:auto;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container .row {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.row .menu {
+    display: flex;
+}
+
+.menu{
+    gap:120px;
+}
+
+.menu a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #000;
+}
+
+.navicons {
+    display: flex;
+}
+
+.navicons{
+    gap:40px;
+}
+
+.navicons a {
+    color: #000;
+    font-size: 20px;
+}
+
+
+.menu a:hover {
+     color: var(--primary);
+}
+
+
+
+.navicons a:hover{
+    color: var(--primary);
+}
+
+
+
+/*=================================== THE HERO SECTION DESIGN START FORM HERE======================== */
+#hero .hero_box {
+    border-radius: 10px;
+}
+
+#hero .hero_image img{
+    width: 100%;
+    height: 800px;
+    position:relative;
+   
+    background-size: cover;
+
+
+}
+
+
+#hero .hero_box {
+  width: 643px;
+  height: 443px;
+  background-color:#FFF3E3;
+  position: absolute;
+  left:60%;
+  top:30%;
+  
+}
+
+
+#hero .hero_box h4{ 
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 125%;
+    color: var(--primary);
+}
+
+
+#hero .hero_box p {
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 16px;
+letter-spacing: 0.19em;
+color: #333;
+}
+
+#hero .hero_box h5{
+
+    margin-top: 17px;
+}
+#hero .hero_box h5 {
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 133%;
+color: #333;
+}
+
+
+#hero .hero_box .btn {
+    display: inline-block;
+    padding: 25px 72px;
+    background-color: var(--primary);
+}
+
+#hero .hero_box .btn:hover { 
+ 
+box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+
+#hero .hero_box .btn{
+    margin-top: 46px;
+}
+
+#hero .hero_box .btn h3 {
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 16px;
+text-transform: uppercase;
+color: #fff;
+}
+
+#hero .hero_box{
+    padding:62px 43px 37px 39px;
+}
+
+/* THE 3RD SECTION DESIGN START FROM HERE */
+
+
+#main_card .card {
+    margin-top: 40px;
+}
+
+#third .text3 h4{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+color: #333;
+transition: ease-in 0.2s;
+
+}
+
+#third .row .icard .img_sizing img {
+    width: 381;
+    height: 480px;
+    border-radius: 20px;
+}
+
+#third .text3 h4:hover , #third .text3 p:hover{
+    color: var(--primary);
+}
+
+
+#third .text3 h4{
+text-align: center;
+ 
+}
+
+#third .text3 {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+#third .text3 p {
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+color: #666;
+}
+
+#third .icard {
+    width: 400px;
+    height: 550px;
+    
+}
+
+
+#third .icard img {
+    display: inline-block;
+    padding:0 10px;
+    transition: ease-out 0.2s;
+    
+
+}
+
+#third .icard img:hover {
+    
+    transform: scale(1.1);
+   
+}
+
+ 
+ 
+
+
+/* CARD DESIGN FORM HERE THE 3RD ONE  */
+
+#third .row .icard p {
+margin-right: 4px;
+margin-top: 20px;
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 22px;
+text-align: center;
+color: #333;
+}
+
+#third .row .icard p:hover {
+    color: var(--primary);
+}
+
+
+
+/* THE MAIN CARD DESIGN START FORM HERE  */
+#main_card .container h4 {
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 40px;
+line-height: 120%;
+text-align: center;
+color: #3a3a3a;
+margin-bottom: 80px;
+}
+
+#main_card .card h5 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 120%;
+    color: #3a3a3a;
+}
+
+
+#main_card .card p{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: #898989;
+}
+
+#main_card .card h6{
+
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: #3a3a3a;
+
+}
+
+
+#main_card .card del{
+ font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+text-decoration: line-through;
+color: #b0b0b0;
+}
+
+#main_card .card .pd {
+ padding: 16px 0 0 16px;
+}
+
+
+#main_card .card{
+        width: 285px;
+        height: 446px;
+        border-radius:10px 10px;
+        background-color:#f4f5f7;
+        position: relative;
+}
+
+#main_card .learn_more h4{
+     font-family: var(--font-family);
+     font-weight: 600;
+     font-size: 16px;
+     line-height: 150%;
+     color: var(--primary);
+}
+
+
+
+#main_card .learn_more h4 {
+    display: inline-block;
+    padding: 12px 74px 12px 82px;
+    border: 1px solid var(--primary);
+    
+}
+
+#main_card .learn_more {
+    margin-top: 50px;
+     text-align: center;
+}
+
+#main_card .learn_more h4:hover {
+   
+    background-color: var(--primary);
+    color: #000;
+}
+
+
+#main_card .card::after{
+    content:"";
+    position: absolute;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background-color:#e9717175;
+    left: 80%;
+    top: 3%;
+
+}
+
+
+
+ 
+#main_card .card img {
+    width: 285px;
+    height: 301px;
+    border-radius: 10px 10px 0 0 ;
+    
+    
+}
+
+#main_card .card {
+    transition: ease-in-out 0.2s ;
+}
+
+#main_card .card:hover{
+    color: var(--primary);
+    text-decoration: underline;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    transform: scale(0.9);
+}
+
+
+
+/* ==================================FOURTH SECTION DESIGN FROM HERE============================================== */
+
+
+
+
+#fourth_section .container {
+    background-color: #fcf8f3;
+}
+
+
+
+
+#fourth_section  .text_four h4{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 40px;
+line-height: 120%;
+color: #3a3a3a;
+
+}
+
+#fourth_section  .text_four p {
+margin-top: 10px;
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: #616161;
+}
+
+
+#fourth_section  .text_four a {
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 16px;
+line-height: 150%;
+color: #fff;
+}
+
+#fourth_section  .text_four a {
+    display: inline-block;
+    margin-top: 20px;
+    padding:12px 36px;
+    background-color: var(--primary);
+}
+
+#fourth_section  .text_four a:hover {
+    background-color: #fcf8f3;
+    color: black;
+    border: 1px solid var(--primary);
+}
+
+
+
+/* DESIGN FOR FOURTH CARD  */
+
+
+
+#fourth_section .boxfour p{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #616161;
+}
+
+#fourth_section .boxfour h4{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 28px;
+line-height: 120%;
+color: #3a3a3a;
+
+}
+
+
+#fourth_section{
+    
+ position:relative;
+}
+ 
+     
+#fourth_section .boxfour {
+    position:absolute;
+    bottom: 10%;
+    left: 40%;
+    width: 217px;
+    height: 130px;
+    background-color:#f4f4f4a9;
+    padding: 32px 0px 32px 32px;
+}
+
+
+#fourth_section .slider div{
+     
+    margin: 5px;
+    height: 10px ;
+    width: 10px;
+    background-color: red;
+    border-radius: 50%;
+    
+}
+
+
+
+/* ================================THE FOOTER PART START FORM HERE============ */
+
+
+#footerops h4 {
+      font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+color: #9f9f9f;
+}
+
+
+#footerops a{
+    display: inline-block;
+    margin-top: 46px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: #000;
+}
+
+#footerops a:hover{
+  color: var(--primary);
+}
+ 
+
+
+#footerops .first_text h4 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 24px;
+    color: #000;
+}
+
+#footerops .first_text p {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+color: #9f9f9f;
+}
+
+
+#footerops .second_text {
+    margin-top: 80px;
+}
+
+#footerops .last_text {
+    margin-bottom: 110px;
+}
+
+

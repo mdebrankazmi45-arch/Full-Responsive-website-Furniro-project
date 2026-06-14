@@ -1,0 +1,240 @@
+@media (max-width: 678px) {
+    .container .menu,.container .navicons {
+                   display: none;
+   
+    }
+   nav .container .mobile_menu {
+    display: block;
+    
+   }
+
+ .mobile_menu{
+    font-size: 45px;
+    margin-right: 40px;
+ }
+
+  #hero .hero_image img {
+   width: 1440px;
+   
+  }
+ #hero .hero_box {
+  width: 800px;
+  background-color:#fff3e39c;
+  margin-left: 150px;
+  
+}
+
+/* THE MAIN CARD DESIGN FROM HERE  */
+#main_card .container h4 {
+  margin-top: 50px;
+}
+
+#main_card .card {
+  justify-content: space-between;
+}
+
+#main_card .card {
+  margin-top: 80px;
+}
+#main_card .card { 
+  border-radius: 20px;
+  height: 846px;
+  width:570px
+ 
+  
+}
+
+#main_card .card img {
+   border-radius: 20px 20px 0 0 ;
+  width: 570px;
+  height: 602px;
+}
+
+
+#main_card .card::after {
+  display: none;
+}
+
+
+/* THE FONT DESIGN OF THE CARD START FORM HERE  */
+
+
+#main_card .container h4 {
+  font-size: 70px;
+}
+
+
+#main_card .card h5 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 120%;
+    color: #3a3a3a;
+}
+
+
+#main_card .card p{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 36px;
+line-height: 150%;
+color: #898989;
+}
+
+#main_card .card h6{
+
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 40px;
+line-height: 150%;
+color: #3a3a3a;
+
+}
+
+
+#main_card .card del{
+ font-family: var(--font-family);
+font-weight: 400;
+font-size: 26px;
+line-height: 150%;
+text-decoration: line-through;
+color: #b0b0b0;
+}
+
+
+#main_card .learn_more h4{
+   font-size: 30px;
+}
+
+
+
+
+/* THE FOURTH SECTION RESPONSIVE START HERE  */
+
+
+#fourth_section .text_four {
+  margin-top: 50px;
+  margin-left:100px;
+  text-align: center;
+}
+
+#fourth_section  .text_four h4{
+ 
+font-size: 80px;
+ 
+
+}
+
+#fourth_section  .text_four p {
+
+font-size: 50px;
+ 
+}
+
+
+#fourth_section  .text_four a {
+ 
+font-size: 46px;
+margin-top: 20px;
+margin-bottom: 100px;
+}
+
+
+#fourth_section .four_image img {
+  margin-left: 50px;
+  width:150%;
+}
+
+
+#fourth_section .four_image2 img{
+  margin-left: 200px;
+  width: 100%;
+}
+
+#fourth_section .boxfour {
+    text-align: center;
+    width: 517px;
+    height: 230px;
+    background-color:#f4f4f4a9;
+    padding: 32px 0px 32px 32px;
+}
+
+#fourth_section .boxfour p{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 150%;
+    color: #616161;
+}
+
+#fourth_section .boxfour h4{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 48px;
+line-height: 120%;
+color: #3a3a3a;
+
+}
+
+/* FOOTER RESPONSIVE START FORM HERE  */
+
+
+#footerops .first_text {
+ margin-top: 70px;
+ align-items: center;
+ width: 100%;
+ 
+}
+
+#footerops .first_text h4 {
+  margin-left: 500px;
+  font-size: 80px;
+  text-decoration: none;
+}
+
+#footerops .first_text p {
+  display:inline-block;
+  margin-left: 300px;
+  justify-content: center;
+  font-size: 40px;
+  text-align: center;
+}
+
+#footerops h4 {
+  text-decoration: underline;
+  font-size: 40px;
+}
+
+#footerops a{
+    display: inline-block;
+    margin-top: 46px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 40px;
+    color: #000;
+}
+
+#footerops .last_text input {
+  
+  font-size: 40px;
+}
+
+#footerops .second_text {
+  width: 100%;
+  text-align: center;
+  margin-top: 40px;
+}
+
+#footerops .third_text {
+   margin-top: 40px;
+  width: 100%;
+  text-align: center;
+  
+}
+
+#footerops .last_text{
+  text-align: center;
+  width: 100%;
+  margin-top: 40px;
+}
+} 
